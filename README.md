@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi, I'm Eddie!
+
+I study Mathematics and Computer Science at UC San Diego.
+
+Reach me at <enw004@ucsd.edu>.
 
 <!--
 **enywang/enywang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
